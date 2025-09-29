@@ -1,0 +1,54 @@
+/* Estilos generales */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #f5a9b8, #a2d2ff);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: #333;
+}
+
+/* Título principal */
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #0b4976;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Párrafo de bienvenida */
+p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+/* Contenedor de navegación */
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* Botones de enlaces */
+nav a {
+  text-decoration: none;
+  padding: 12px 24px;
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+  border-radius: 25px;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Efecto hover */
+nav a:hover {
+  background: #0056b3;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
